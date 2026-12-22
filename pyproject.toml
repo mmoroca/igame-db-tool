@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igame-db-tool"
+version = "0.1.0"
+description = "iGame Database Tool — Cross-platform Python GUI & CLI to clean titles, assign genres, and enrich Year/Players/Chipset metadata for Commodore Amiga iGame v2.x CSV gamelists"
+readme = "README.md"
+authors = [{ name = "mmoroca" }]
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["amiga", "igame", "whdload", "retro", "gamelist", "csv"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: X11 Applications",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+]
+
+[project.scripts]
+igame-db-tool = "ig_tool.cli:main"
+igame-db-tool-gui = "ig_tool.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["ig_tool*"]
