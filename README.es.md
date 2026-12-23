@@ -6,6 +6,8 @@ Reimplementación multisistema en Python puro (GUI + CLI) de **I-Game Tool** par
 
 *Read this in English: [README.md](README.md).*
 
+<img width="1250" height="818" alt="Interfaz de iGame Database Tool" src="https://github.com/user-attachments/assets/5ae8c663-24be-453f-9521-6f220a366040" >
+
 ## Créditos
 
 - **Idea original y bases de datos:** Inspirado en **IG_Tool** de **Paul Vince (MrV2K)** ([MrV2K/IG_Tool](https://github.com/MrV2K/IG_Tool)). Los ficheros principales (`IG_Data.dat` y `genres`) se descargan bajo demanda desde la carpeta de MrV2K en Turran, y los metadatos extendidos (`Year`, `Players`, `Chipset`) provienen de [MrV2K/WHDLoad-Database](https://github.com/MrV2K/WHDLoad-Database) (`WHDLoad_Database.json`).
