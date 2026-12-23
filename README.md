@@ -7,6 +7,7 @@ Cross-platform Python reimplementation (GUI + CLI) of **I-Game Tool** to improve
 *Read this in Spanish: [README.es.md](README.es.md).*
 
 <img width="1250" height="818" alt="iGame Database Tool interface" src="https://github.com/user-attachments/assets/5ae8c663-24be-453f-9521-6f220a366040" >
+<img width="1280" height="720" alt="iGame running on TheA1200" src="https://github.com/user-attachments/assets/3c816dae-168a-4bf4-b278-8263d8bc2b80" />
 
 ## Credits
 
