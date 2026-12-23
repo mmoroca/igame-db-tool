@@ -15,6 +15,9 @@ dist/
 venv/
 env/
 
+# Local development tests (not published to GitHub)
+tests/
+
 # Local iGame user files and downloaded databases (never commit personal lists or third-party DBs)
 *.csv
 *.tmp

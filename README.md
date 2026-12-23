@@ -82,12 +82,6 @@ python3 igame-db-tool.py list gameslist.csv --match --unknown
 python3 igame-db-tool.py tag gameslist.csv -o tagged.csv --pattern "*AGA*" --tag AGA
 ```
 
-## Running Tests
-
-```bash
-python3 -m unittest discover -s tests -v
-```
-
 ## License
 
 GNU General Public License v3.0 or later ([LICENSE](LICENSE)). Third-party databases (`IG_Data.dat`, `genres`, `WHDLoad_Database.json`) are downloaded on demand by the user and are not redistributed in this repository.
