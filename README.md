@@ -6,6 +6,8 @@ Cross-platform Python reimplementation (GUI + CLI) of **I-Game Tool** to improve
 
 *Read this in Spanish: [README.es.md](README.es.md).*
 
+<img width="1250" height="818" alt="iGame Database Tool interface" src="https://github.com/user-attachments/assets/5ae8c663-24be-453f-9521-6f220a366040" >
+
 ## Credits
 
 - **Original concept & databases:** Inspired by **IG_Tool** by **Paul Vince (MrV2K)** ([MrV2K/IG_Tool](https://github.com/MrV2K/IG_Tool)). The core files (`IG_Data.dat` and `genres`) are downloaded on demand from MrV2K's folder on Turran, and extended metadata (`Year`, `Players`, `Chipset`) is sourced from MrV2K's [WHDLoad-Database](https://github.com/MrV2K/WHDLoad-Database) (`WHDLoad_Database.json`).
